@@ -5,7 +5,7 @@ function validate(e){
     const msgBox = document.getElementById("confirmPassword").value;
 }
 let message
- = '';
+ = "";
 if(email===''){
     message = 'Please Enter Your Email.';
     msgBox.style.color = 'red';
